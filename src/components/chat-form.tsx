@@ -69,7 +69,11 @@ export default function ChatForm({ onSubmit, isLoading }: ChatFormProps) {
   const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
-      handleSubmitForm(e.currentTarget.form as HTMLFormElement);
+      // We need to get the form and submit it to trigger the onSubmit event
+      const form = e.currentTarget.form;
+      if (form) {
+        form.requestSubmit();
+      }
     }
   };
 
