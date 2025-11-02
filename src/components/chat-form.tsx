@@ -108,7 +108,7 @@ export default function ChatForm({ onSubmit, isLoading }: ChatFormProps) {
             onChange={(e) => setQuestion(e.target.value)}
             onKeyDown={handleKeyDown}
             placeholder={
-              isLoading ? "VisionAI is thinking..." : "Ask a question or upload an image..."
+              isLoading ? "Hamid's AI is thinking..." : "Ask a question or upload an image..."
             }
             className="w-full border-none focus-visible:ring-0 shadow-none resize-none p-2 text-base bg-transparent"
             rows={1}

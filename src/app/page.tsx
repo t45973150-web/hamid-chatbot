@@ -81,7 +81,7 @@ export default function Home() {
         <Eye className="w-8 h-8 text-primary" />
         <Sparkles className="w-8 h-8 text-accent" />
         <h1 className="ml-3 text-2xl font-headline font-bold tracking-tight">
-          VisionAI Assist
+          Hamid's AI
         </h1>
       </header>
 
@@ -109,7 +109,7 @@ export default function Home() {
               <Eye className="w-20 h-20 text-primary/50" />
               <Sparkles className="w-16 h-16 text-accent/70 absolute -bottom-4 -right-4" />
             </div>
-            <h2 className="text-2xl font-semibold">Welcome to VisionAI Assist</h2>
+            <h2 className="text-2xl font-semibold">Welcome to Hamid's AI</h2>
             <p className="mt-2 max-w-sm">Ask me a question or upload an image and ask about its content. Let's explore together!</p>
           </div>
         )}

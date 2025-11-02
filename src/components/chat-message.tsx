@@ -45,7 +45,7 @@ export default function ChatMessage({ interaction }: ChatMessageProps) {
             </AvatarFallback>
           </Avatar>
           <div className="flex-1 space-y-2 pt-1.5 bg-card/50 rounded-lg p-4">
-            <p className="font-semibold text-primary">VisionAI Assist</p>
+            <p className="font-semibold text-primary">Hamid's AI</p>
             <p className="text-foreground/90 whitespace-pre-wrap">{answer}</p>
           </div>
         </div>
