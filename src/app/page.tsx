@@ -5,6 +5,7 @@ import { useToast } from "@/hooks/use-toast";
 import type { Interaction } from "@/lib/types";
 import { generateAnswerFromText } from "@/ai/flows/generate-answer-from-text";
 import { generateAnswerFromTextAndImage } from "@/ai/flows/generate-answer-from-text-and-image";
+import 'regenerator-runtime/runtime';
 
 import { Eye, Sparkles } from "lucide-react";
 import ChatForm from "@/components/chat-form";
